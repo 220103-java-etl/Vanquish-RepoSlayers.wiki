@@ -14,3 +14,19 @@ Erik Thomas: Yesterday: After Browsing the curriculum, and Reading the policies 
 
 Courtney Hart: Yesterday, I spent most of the day trying to set up the many different accounts required for this job. Between the portal, connect, Revature Pro, and ADP, I’m still learning what each different site is for. Also, we went over basic computer organization and the command line. I bought a new laptop, so I’m still trying to figure out how to use it. As a former Macbook girl, I’m more used to the terminal.
 
+##Tuesday
+
+Daniel Gutierrez: Yesterday - I worked with getting everything together for my Java IDE and went over the CLI commands. I didn't really have some roadblocks, just more so trying to get in the flow of Revature. 
+
+Chris - Researched info on Generics in Java and the comparison between them and method overloading.
+
+Troy - yesterday went over my notes and command words. This morning watch lecture videos on terminal on command line editor, hello world, and match my notes. Tried out few thing on Intelli especially the hello world.
+
+Erik Thomas: Yesterday-Today: Practiced publishing local files to Github and debugging the configuration files for InteliJ
+
+Courtney Hart: Yesterday, we learned about Git and Github, environment variables, and file permissions. Learning about Git and Github was stressful as I had never used Github before, but I think I got the basics down. I am going to work on memorizing some of the Git commands.
+
+Leonardo Molina – Yesterday I created a remote repository and I cloned it to my local machine, then I created a file from the command line and edited it with nano (added notes from what we did Tuesday on it) to get some practice. I added, committed, and pushed the file to the remote repository. I did several trials and error where I change the remote repository so I could pull it to my machine, after that I went over the definitions of package managers, Unix, and environmental variables.
+
+
+
