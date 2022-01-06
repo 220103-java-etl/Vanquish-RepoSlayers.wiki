@@ -1,6 +1,6 @@
 RepoSlayers Week 1:
 
-##Monday 
+##Tuesday 
 
 Daniel Gutierrez: Yesterday - I finished the onboarding paperwork and reviewed AWS cloud practitioner information, Today I plan to go over the weeks curriculum and roadblocks - not having access to the connect application just yet. 
 
@@ -14,7 +14,7 @@ Erik Thomas: Yesterday: After Browsing the curriculum, and Reading the policies 
 
 Courtney Hart: Yesterday, I spent most of the day trying to set up the many different accounts required for this job. Between the portal, connect, Revature Pro, and ADP, I’m still learning what each different site is for. Also, we went over basic computer organization and the command line. I bought a new laptop, so I’m still trying to figure out how to use it. As a former Macbook girl, I’m more used to the terminal.
 
-##Tuesday
+##Wednesday
 
 Daniel Gutierrez: Yesterday - I worked with getting everything together for my Java IDE and went over the CLI commands. I didn't really have some roadblocks, just more so trying to get in the flow of Revature. 
 
@@ -29,4 +29,17 @@ Courtney Hart: Yesterday, we learned about Git and Github, environment variables
 Leonardo Molina – Yesterday I created a remote repository and I cloned it to my local machine, then I created a file from the command line and edited it with nano (added notes from what we did Tuesday on it) to get some practice. I added, committed, and pushed the file to the remote repository. I did several trials and error where I change the remote repository so I could pull it to my machine, after that I went over the definitions of package managers, Unix, and environmental variables.
 
 
+##Thursday
+
+Daniel: Yesterday I went over the Java IS-A relationship syntax and continued to look up polymorphism and common examples. I didn't have too many issues, I just want to get more comfortable on the IDE.
+
+Leonardo Molina- Yesterday I finished the challenges of HackerRank and I re=created the java example we did in class about inheritance and polymorphism, I had some trouble with the package management, for some reason IntelliJ wasn’t letting me compile my code, eventually it did; I believe it wasn’t letting me because I didn’t have the main method in the correct place. After that I pulled the .java notes files that Dan did in class, but I couldn’t execute them, I still haven’t figured out why.
+
+Chris - Researched Upcasting and Downcasting in Java, abstract/interface classes and methods, and came up with a personal definition for Polymorphism.
+
+Troy - Create a new project in Intellij to practice class and objects with characters from my original story. Solved some problems with Maven. This morning took a deep dive in my personal notes and match it with GitHub notes. researched polymorphism on google.
+
+Courtney Hart: Yesterday, I researched OOP pillars, the JDK, and Java basics. I had a hard time setting up Intellij, but I eventually figured it out. We also did some Hackerrank challenges, but my Java is a little rusty and had to look up some syntax things.
+
+Erik Thomas: Yesterday: After pondering the definition of polymorphism I came up with, "The feature of Object Oriented programming that interprets objects based on their class or type that can be applied to achieve the desired output."
 
