@@ -43,3 +43,18 @@ Courtney Hart: Yesterday, I researched OOP pillars, the JDK, and Java basics. I 
 
 Erik Thomas: Yesterday: After pondering the definition of polymorphism I came up with, "The feature of Object Oriented programming that interprets objects based on their class or type that can be applied to achieve the desired output."
 
+##Friday 
+
+Daniel - Yesterday, I continued to look at constructors and casting a bit, I've been watching some other videos just on abstraction and the OOP concepts. I had a few roadblocks but it doesnt feel as problematic today.
+
+Leonardo Molina – Yesterday I practiced a bit with constructors and with overriding methods within classes. I also went over the notes and the study files on RevaturePro. I practice in git bash to run and compile my code withing the terminal.
+
+Courtney Hart: Yesterday I studied constructors, abstraction, and encapsulation. I thought I understood these concepts before, but I came out of yesterday's session confused. I spent the rest of my day studying, so I think I got it figured out now.
+
+Troy - Yesterday I was focusing more inheritance programing. Matching my notes and looking up videos. I felt like actually understand superclass. This morning fix some of my mistakes on my program.
+
+Erik Thomas: Yesterday: After Browsing the curriculum, I reviewed personal java projects and learned how to pull and push java projects using the terminal.(and learning never post to the main folder without a push request)
+
+Chris - Looked into Map/HashMap in Java, Abstract Methods and Classes, git pull requests, and the difference in Final and Abstract.
+
+
