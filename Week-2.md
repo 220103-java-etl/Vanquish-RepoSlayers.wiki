@@ -1,0 +1,1 @@
+Leonardo Molina – During the weekend I studied the curriculum for the QC, I also worked on the Java Labs on GitHub to practice my syntax. I did the abstract class lab, the constructors lab, the array list lab and the Access Modifiers lab.
