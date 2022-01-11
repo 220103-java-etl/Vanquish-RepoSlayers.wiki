@@ -9,3 +9,18 @@ Daniel Gutierrez: Over the weekend, I did some outside projects dealing with Rea
 Christopher Crawford - Worked on coding assignments from Abstract-Classes to Creating a list with an array. Also studied the material for the week.
 
 Courtney Hart - Friday, we talked about conditional statements and arrays, packages and imports,  casting, and the SDLC. I struggled with the SDLC.
+
+##Tuesday
+Leonardo Molina – Yesterday I started making more notes for week one since I didn’t do that good on the first QC, I just went over the curriculum and made notes about the definitions of everything.
+
+Daniel Gutierrez: Yesterday, I worked on the structure of my answers and became familiar with concepts even more. Today, I am going over my study technique to lean into a better study approach.
+
+Courtney Hart - Yesterday, I spent the majority of the day studying as we had our QC's and one on ones. I focused on Git. I am still having a hard time with Git. I am going to figure out a study routine.
+
+Troy Cogdell - Yesterday - I went study git basics, for, while-loop and do-while loop, control-flow statement. Doing the abstract class.
+
+Chris - Worked on HackerRank challenges. Studied more using Git and GitHub. Reviewed older projects to check for improvement. Also looked up the difference between Array and List, and echo vs touch.
+
+Erik Thomas: Yesterday: After leaving the Zoom, I proceeded to study for the quiz being held today. More specifically, commiting to memory how to clone, push, and pull to a repository using Git commands.
+
+
