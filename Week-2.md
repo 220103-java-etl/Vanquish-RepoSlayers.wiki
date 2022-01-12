@@ -24,3 +24,21 @@ Chris - Worked on HackerRank challenges. Studied more using Git and GitHub. Revi
 Erik Thomas: Yesterday: After leaving the Zoom, I proceeded to study for the quiz being held today. More specifically, commiting to memory how to clone, push, and pull to a repository using Git commands.
 
 
+##Wednesday
+
+Leonardo Molina – Yesterday I reviewed the notes from class and made my own notes over String methods, Variable Scopes and the Scanner(Read from Console)
+
+Troy - Yesterday I went over my quiz and study the answer, watched YouTube full stack and this morning went over my strings, and study code syntax.
+
+Courtney Hart - Yesterday, we looked into access and non access modifiers and strings. I was very nervous about learning about the heap and stack, but it was pretty straightforward. I'm still trying to figure out static. I practiced my programming, trying to figure out when what tool would be more applicable like static vs public.
+
+Daniel Gutierrez - yesterday I looked at all of the curriculum concepts and a few videos on scanner and string builder, buffer to understand that a bit more. Today I would like to look up more of the object classes.
+
+Chris - Studied Regex thoroughly as well as looked up more on string methods. Roadblock: figuring out how each character within regex interacts with each other.
+
+Erik Thomas: Yesterday: After breaking out into groups I saved pdf's of the 2 Java quizzes and marked the questions I got right and the one's I needed improvement on. I also created a key and posted them in personal groups on Discord.
+
+
+
+
+
