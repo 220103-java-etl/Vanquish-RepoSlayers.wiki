@@ -39,6 +39,19 @@ Chris - Studied Regex thoroughly as well as looked up more on string methods. Ro
 Erik Thomas: Yesterday: After breaking out into groups I saved pdf's of the 2 Java quizzes and marked the questions I got right and the one's I needed improvement on. I also created a key and posted them in personal groups on Discord.
 
 
+##Thursday
+
+Chris - Looked into Template literals in JavaScript, difference between package and folder, shortcuts within IntelliJ, difference between MongoDB & PostgreSQL, internet protocols, and Single-responsibility principle.
+
+Daniel Gutierrez: Yesterday I watched a Java library management system tutorial on YouTube, Today I plan on doing the same to review concepts. Roadblocks: rushing through code and making small mistakes.
+
+Courtney - Yesterday I learned about error checking, exceptions, and looked into our project 1 design. I understand how all the different layers interact, but I had a hard time implementing methods in the data access object class.
+
+Troy - Yesterday I study abstract class and interface. Did some more coding on the library app. I also went over exception handling some more.
+
+Erik Thomas: Yesterday: After learning about Exceptions and creating a database for creating login credentials. I tested other ways in how to make my program work.
+
+
 
 
 
