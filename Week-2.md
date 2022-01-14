@@ -51,6 +51,19 @@ Troy - Yesterday I study abstract class and interface. Did some more coding on t
 
 Erik Thomas: Yesterday: After learning about Exceptions and creating a database for creating login credentials. I tested other ways in how to make my program work.
 
+##Friday
+Leonardo Molina - Yesterday I didn't get to study as much since on Wednesday I had to go to my hometown for some family matter, I came back yesterday night from my hometown.
+
+Chris - Researched methods in Java for ArrayList, HashMap, and Queue. Looked at Collections in Java as well.
+
+Daniel Gutierrez: Yesterday I went over the recording from the Library Management Code Along and I am trying to think more like a programmer.
+
+Courtney Hart - Yesterday, we looked over the collection API, maps, and testing. Testing is pretty straight forward. I studied the collection api and came out with more questions than answers.
+
+Erik Thomas - Looked into Java Curriculum in preparation for Week 3 Quiz. Familiarized self with different kinds of Exceptions and how to use dedication.
+
+Troy - yesterday I went over for loops videos. I am still debugging my library app. exceptions handling studying.
+
 
 
 
