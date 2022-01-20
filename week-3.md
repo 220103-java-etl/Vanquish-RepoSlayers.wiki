@@ -25,6 +25,7 @@ Chris - Worked through Week 1 Material to help solidify the material and make a 
 Troy - yesterday I review the answers from the test answers. Look over my library mock app as well just written notes. this morning I watched videos on interface.
 
 ##Thursday
+
 Courtney: Yesterday, we studied SQL. I need to study SQL syntax. All also worked on the project, but it's not going well. I hope that once I get SQL incorporated into my Java, things will start to solidify. 
 
 Erik: yesterday: After lessons, I took notes of SQL and took the SQL micro-course in the Revature curriculum.
