@@ -25,5 +25,16 @@ Chris - Worked through Week 1 Material to help solidify the material and make a 
 Troy - yesterday I review the answers from the test answers. Look over my library mock app as well just written notes. this morning I watched videos on interface.
 
 ##Thursday
+Courtney: Yesterday, we studied SQL. I need to study SQL syntax. All also worked on the project, but it's not going well. I hope that once I get SQL incorporated into my Java, things will start to solidify. 
+
+Erik: yesterday: After lessons, I took notes of SQL and took the SQL micro-course in the Revature curriculum.
+
+Chris- Finished covering Week 1 and Week 2 material, tested some SQL scripts, as well as cloned the repo for project and reviewed the start.
+
+Leonardo Molina - Yesterday I started working on project 1, I was just going over the business rules and I was trying to implement them
+
+Troy - Yesterday I went over the reimbursement project. I review control flow statements for appdrivers. I went over SQL as well.
+
+Dannie- Yesterday I went over more of the project and practiced some of manipulating variables, methods, and arrays. Roadblocks: I was doing some research on UX/UI and linking certain things for better user interaction in the banking app
 
 ##Friday
