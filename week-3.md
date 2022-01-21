@@ -24,7 +24,7 @@ Chris - Worked through Week 1 Material to help solidify the material and make a 
 
 Troy - yesterday I review the answers from the test answers. Look over my library mock app as well just written notes. this morning I watched videos on interface.
 
-##Thursday
+## Thursday
 
 Courtney: Yesterday, we studied SQL. I need to study SQL syntax. All also worked on the project, but it's not going well. I hope that once I get SQL incorporated into my Java, things will start to solidify. 
 
@@ -38,7 +38,8 @@ Troy - Yesterday I went over the reimbursement project. I review control flow st
 
 Dannie- Yesterday I went over more of the project and practiced some of manipulating variables, methods, and arrays. Roadblocks: I was doing some research on UX/UI and linking certain things for better user interaction in the banking app
 
-##Friday
+## Friday
+
 courtney: Yesterday, we made another practice DB, looked into the JDBC, and worked on our libraryapp some more. I kept getting lost because I would run into an error, but i would be too stubborn to ask for help. After work, i went through some videos to explain the libraryapp and worked on the project. I'm still not sure how the models package fits into the project, besides the constructors.
 
 Chris- Worked on project. Finished the ConnectionFactory and the beginning of the driver. Trying to understand how they all connect with each other before writing all the code.
