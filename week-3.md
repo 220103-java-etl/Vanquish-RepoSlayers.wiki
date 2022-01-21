@@ -39,3 +39,18 @@ Troy - Yesterday I went over the reimbursement project. I review control flow st
 Dannie- Yesterday I went over more of the project and practiced some of manipulating variables, methods, and arrays. Roadblocks: I was doing some research on UX/UI and linking certain things for better user interaction in the banking app
 
 ##Friday
+courtney: Yesterday, we made another practice DB, looked into the JDBC, and worked on our libraryapp some more. I kept getting lost because I would run into an error, but i would be too stubborn to ask for help. After work, i went through some videos to explain the libraryapp and worked on the project. I'm still not sure how the models package fits into the project, besides the constructors.
+
+Chris- Worked on project. Finished the ConnectionFactory and the beginning of the driver. Trying to understand how they all connect with each other before writing all the code.
+
+Dannieee- I worked on the project even more like setting up the SQL and reading more into some other packages that could help with the arithmetic portion of my project. Roadblocks -  I had a problem with running a portion of my table.
+
+Leonardo Molina - Yesterday I was working on the project trying to successfully connect it to my database. I also started the driver and some code to retrieve information in the userDAO. I also started editing the tables on my database
+
+Erik Thomas: Yesterday: After lessons I made sure my work was in sync with what was done in class. I did not stop until I was able to successfully connect my java project to DBeaver.
+
+Troy - Yesterday I did more lab assignment-hashset, map, keyset, for and do-while. I did hack exercise on a site. I went over my SQL db. study some SQL terms.
+
+
+ 
+
