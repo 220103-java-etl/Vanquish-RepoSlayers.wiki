@@ -12,3 +12,20 @@ Chris - Studied week 3 topics before and after QC, looked through html tags and 
 
 Erik Thomas: Yesterday: I worked on my project and studied for QC's. Afterwards I continued the project trying to find the reason in my error in my Authorization service.java.
 
+# Wednesday
+
+Troy - Yesterday I worked on my project more going over my DAOs, my test classes, Users classes and finishing building the skeleton for my own. I also start my about page for HTML as well watched video on the HTML. Went over my quizzes and review the answers.
+
+dannieee- yesterday I went over the html concepts and build a lot of the front end for the  project. I built a lot of the css that I needed as well. I'm not sure that I used the right amount of html pages but I'll go over that in one on ones.
+
+Erik Thomas: Yesterday: I hit a snag in my progress on the solo project however, with the help of the trainer I was able to use java to confirm the status of my "users" table in dbeaver. I also practiced how to fill out and create forms with an html file.
+
+Chris- Went over web servers and ensured project could login and register a new user on the database. Need to finish the update and delete methods.
+
+Courtney - yesterday I practiced more html, learned about servlets and figured out 2 issues I was stuck on. Then, I implemented my reimbursements class. now, I need to throw errors where they need to be thrown, and figure out some math for the reimbursements. I also need to figure out why my tests won't run
+
+Leo - Yesterday I was working on the project. I also went over some notes for html. I was working on my pc and it ended up not turning on and so I started the project again from the start because I didn't push it to GitHub(I started over in my laptop
+
+
+
+
