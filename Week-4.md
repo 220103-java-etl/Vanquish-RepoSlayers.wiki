@@ -26,6 +26,21 @@ Courtney - yesterday I practiced more html, learned about servlets and figured o
 
 Leo - Yesterday I was working on the project. I also went over some notes for html. I was working on my pc and it ended up not turning on and so I started the project again from the start because I didn't push it to GitHub(I started over in my laptop
 
+# Thursday
+
+Troy - Yesterday I finish my tables in SQL, connecting my DAO's to my database, and went over notes again. I also did some reviewing over html and java with videos.
+
+Chris- Studied more about Servlets and how to implement them in my own project.
+
+Courtney: after work, i spent most the day studying instead of the project so that i can get around to implementing the servlet stuff.
+
+dannieee- Yesterday I went over the servlet theory, hierarchy, lifecycle, and html theory. I took a break from the project to study but today I plan on finishing the rest of my db and looking over the reimbursement dao
+
+Leonardo: Yesterday I mostly spent the entire afternoon working on my project trying to figure things out and trying to implement the business logic
+
+Erik Thomas: Yesterday: After the lesson on submitting forms and servlets, I spent time on my project learning how to add data to a database table using Java.
+
+
 
 
 
