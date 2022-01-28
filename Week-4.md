@@ -40,7 +40,18 @@ Leonardo: Yesterday I mostly spent the entire afternoon working on my project tr
 
 Erik Thomas: Yesterday: After the lesson on submitting forms and servlets, I spent time on my project learning how to add data to a database table using Java.
 
+# Friday
 
+Troy Yesterday worked on my project writing code and debugging it, and review more on Java and some SQL watching YouTube videos. 
 
+Dannieee-yesterday, I went over some of the recordings for Enum classes and worked on my project a bit. I did read someone's pdf file on servlets which I sent to the discord for everyone to refer too. Roadblocks-I finally made a break through with understanding some concepts so I'll approach the rest of the project the same way
+
+Leo -Yesterday I mainly worked on the project trying to finish the business logic and the connectivity from Java to database
+
+Courtney: yesterday I studied a little and worked on my project. none of my tests run even though my method's seem to work right. made some minor adjustments. this servlet stuff is completely going over my head.
+
+Chris- Looked into Http regarding codes, requests, and responses. Also looked at JSON files and how to implement them into project. And more info on NullPointerException.
+
+Erik Thomas: Yesterday: I worked on writing values to the database. Otherwise, I began designing the login page for the project using servlets.
 
 
