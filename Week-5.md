@@ -12,17 +12,17 @@ Leonardo - During the weekend I mainly worked on the project; I didn't do much e
 Troy - Yesterday I went over study sheet and I worked on  the project.
 
 # Tuesday
-Courtney - 
+Courtney - yesterday I worked on my reimbursements stuff, the servlets, and the reimbursements dao
 
-Daniel - 
+Daniel - Yesterday I worked on reintroduce vanilla JavaScript to implement into my project and looked at the reimbursements servlet for my project and the reimbursement form
 
-Erik - 
+Erik - Yesterday: I worked on servlets and my html in prep for adding javascript.
 
-Chris - 
+Chris - Worked on project.
 
-Leonardo - 
+Leonardo - Yesterday I was working on the project, I was working on the servlets and the HTML pages
 
-Troy - 
+Troy - Yesterday work on the project and went over the quizzes.
 
 # Wednesday
 Courtney - 
