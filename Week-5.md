@@ -25,17 +25,17 @@ Leonardo - Yesterday I was working on the project, I was working on the servlets
 Troy - Yesterday work on the project and went over the quizzes.
 
 # Wednesday
-Courtney - 
+Courtney - yesterday I tried to get stared on my js but then I realized my add reimbursement method didn't work so I had to scrap the whole method and adjust my database
 
-Daniel - 
+Daniel - Yesterday I went over the servlet video again because it's just not solidifying but I had a lot of help from some batchmates and I did change my css around and imported a new logo. I need to work on the math portion of my program today and then I need to finish my reimbursement servlet and make sure everything can run smoothly
 
-Erik - 
+Erik - Yesterday: I worked on my project. Now It redirects to the next page but doesn't correctly read it's form.
 
-Chris - 
+Chris - Worked on project.
 
-Leonardo - 
+Leonardo - Yesterday I mainly worked on the project, I got the reimbursement servlet done
 
-Troy - 
+Troy - yesterday I worked on my project getting my servlets and webxml right. I debug my models and service classes.
 
 # Thursday
 Courtney - 
