@@ -38,7 +38,7 @@ Leonardo - Yesterday I mainly worked on the project, I got the reimbursement ser
 Troy - yesterday I worked on my project getting my servlets and webxml right. I debug my models and service classes.
 
 # Thursday
-Courtney - 
+Courtney - worked on my project
 
 Daniel - yesterday I looked more into js fetch, promises, and reworked my project a bit more. I did have a few road blocks so I will be spending most of the afternoon on reworking my db and reimbursement servlet.
 
