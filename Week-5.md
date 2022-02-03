@@ -40,15 +40,15 @@ Troy - yesterday I worked on my project getting my servlets and webxml right. I 
 # Thursday
 Courtney - 
 
-Daniel - 
+Daniel - yesterday I looked more into js fetch, promises, and reworked my project a bit more. I did have a few road blocks so I will be spending most of the afternoon on reworking my db and reimbursement servlet.
 
-Erik - 
+Erik - Yesterday: I worked om my project and now I can smoothly move between web pages.
 
-Chris - 
+Chris - Worked on project.
 
-Leonardo - 
+Leonardo - Yesterday I kept working on my project, I was trying to implement the JavaScript into the project
 
-Troy - 
+Troy - yesterday I went over video, personal notes, and articles over java, sql, and html syntax and concepts, and trying to debug my uncheck exemption in my project.
 
 # Friday
 Courtney - 
