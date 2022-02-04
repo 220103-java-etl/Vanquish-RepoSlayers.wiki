@@ -53,7 +53,7 @@ Troy - yesterday I went over video, personal notes, and articles over java, sql,
 # Friday
 Courtney - 
 
-Daniel - 
+Daniel - Thursday I spent most of my day studying for QC. BUT I practiced my presentation a couple times and reached out for help with my project. Now I must say... I dont have a lot of it finished but realizing I have learned so much in such a short time is really cool to see. I have a lot to learn and a lot to implement but I did write a lot of pseudocode to show my thought process. I did also finish a presentation slideshow. I had a lot of pain points when working the project, but it means I'm learning. 
 
 Erik - 
 
