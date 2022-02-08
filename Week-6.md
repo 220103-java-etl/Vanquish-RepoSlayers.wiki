@@ -1,4 +1,4 @@
-Monday:
+## Monday
 
 Dannieee - I got a new programming /problem solving book to help me with thinking through problems with constraints. Today I plan on going over continuous integration/continuous delivery methods for better product management.
 
