@@ -24,6 +24,8 @@ Troy - I was watching JavaScript video, review js demos and worked on my project
 
 Dannie-yesterday I worked on my project and studied the first of the week's concepts.
 
+Erik - Yesterday I studied my project.
+
 ## Wednesday
 
 
