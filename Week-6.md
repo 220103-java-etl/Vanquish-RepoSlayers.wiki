@@ -40,6 +40,13 @@ Leonardo- - Yesterday I studies over some week 4 concepts that I needed to under
 
 
 ## Thursday
+Courtney - yesterday I studied javascript
+
+Dannieee- yesterday I worked on my login servlet so that the manager could also sign on and watched some of the js recordings. I also went over the js curriculum but not as in-depth as I should have. Roadblocks: Just not enough time in the day.
+
+Troy Yesterday I worked on my project
+
+Leonardo - Yesterday I studied over Servlets and JavaScript for QC
 
 
 ## Friday
