@@ -50,5 +50,7 @@ Leonardo - Yesterday I studied over Servlets and JavaScript for QC
 
 Chris - Used Mockaroo to create data for project 2 and made changes to create "dirty data"
 
+Erik Thomas - Yesterday, I prepared my project 1 for its second presentation
+
 ## Friday
 
