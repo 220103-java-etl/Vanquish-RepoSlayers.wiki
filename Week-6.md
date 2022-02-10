@@ -48,6 +48,7 @@ Troy Yesterday I worked on my project
 
 Leonardo - Yesterday I studied over Servlets and JavaScript for QC
 
+Chris - Used Mockaroo to create data for project 2 and made changes to create "dirty data"
 
 ## Friday
 
