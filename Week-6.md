@@ -53,4 +53,14 @@ Chris - Used Mockaroo to create data for project 2 and made changes to create "d
 Erik Thomas - Yesterday, I prepared my project 1 for its second presentation
 
 ## Friday
+Leonardo - Yesterday I studied over some concepts I couldn't answer on QC and I helped some of my peers on their project
+
+Troy - Yesterday I was debugging and writing java-script for my project.
+
+Chris - Checked the difference between Ajax and Fetch as well as learned more about data structures and event handlers in JavaScript.
+
+Courtney - yesterday I studied for the qc, learned about hibernate, and helped some people debug their project.
+
+Dannieee- Yesterday I studied for qc and then looked at forwarding vs redirects after. Roadblocks I couldn't find my dbeaver schema folder and then when I went to research why stack overflow was down.
+
 
