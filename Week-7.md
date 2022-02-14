@@ -1,4 +1,5 @@
 MONDAY
+
 Leonardo - During the weekend I just studied over concepts I got asked during QC and went over last week's curriculum
 
 Courtney-I studied last weeks curriculum. road block: burnt out.
