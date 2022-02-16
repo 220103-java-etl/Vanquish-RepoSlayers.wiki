@@ -26,3 +26,16 @@ Troy - I studied last week material and went over the quiz.
 Courtney-yesterday I learned about the spring framework and studied the hibernate API
 
 Erik Thomas: Yesterday I reviewed selemium and Gherkin in prep for qcs.
+
+##Wednesday
+Leonardo - Yesterday I just studied for QC
+
+Erik Thomas: Yesterday I studied for one on ones in regards to BDD and Threading
+
+Troy - I recreated the test demo going over selenium, study the last week material and watch spring videos.
+
+Courtney - Yesterday, I studied the spring basics. Im having a hard time handling the terms. "loosely coupled" "dependency injection" "inversion of control"
+
+Chris - Chris - Studied hibernate, selenium, cucumber and thought about project 2 start plans.
+
+dannieee- Yesterday I finally finished my school project and turned that in and had some time to go over a bit of the concepts from last week. I still want to watch some other videos to solidify concepts
