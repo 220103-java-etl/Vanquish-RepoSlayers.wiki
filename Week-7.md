@@ -39,3 +39,16 @@ Courtney - Yesterday, I studied the spring basics. Im having a hard time handlin
 Chris - Chris - Studied hibernate, selenium, cucumber and thought about project 2 start plans.
 
 dannieee- Yesterday I finally finished my school project and turned that in and had some time to go over a bit of the concepts from last week. I still want to watch some other videos to solidify concepts
+
+##Thursday
+
+Courtney - yesterday, I stayed focusing on the spring core basics. Springs really making me nervous. This stuff is alien to me. I have no idea whats going on in lectures bc i'm always a few steps behind concept wise
+
+Troy - I went over more spring mvc, watching videos over it and overviewing the spring mvc demo.
+
+Chris - Worked on Spring and how to apply to project 2. Tested out some of the different annotations and tried to see what they were capable of.
+
+Erik Thomas: Yesterday I reviewed the program we made with Kevin.
+
+Dannieee- Yesterday, I studied Spring introductions and the Spring Ecosystem.  RoadBlocks: I would like to see some more demos but I can take the time do that later this evening.
+
