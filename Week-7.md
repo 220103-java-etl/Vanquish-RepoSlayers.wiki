@@ -52,3 +52,15 @@ Erik Thomas: Yesterday I reviewed the program we made with Kevin.
 
 Dannieee- Yesterday, I studied Spring introductions and the Spring Ecosystem.  RoadBlocks: I would like to see some more demos but I can take the time do that later this evening.
 
+
+##Friday
+Leonardo - Yesterday I worked on project 2 with my group and I studied Hibernate from last week. This weekend I'll go over this week's material
+
+Dannieee- I reviewed over SpringData and SpringORM and went over a bit of the AOP concepts and annotations. RoadBlocks: not having everything really click just yet, but I'll get there.
+
+Courtney-Focused on spring core configuration stuff because I figured if I got that down, the spring mvc and spring boot would be easier to understand.
+
+Erik Thomas: Yesterday I reviewed Spring MVC and discussed roles on project 2 with my group.
+
+Troy - worked on the project 2 with my group, and had to debug my clone project. I went over notes on spring.
+
