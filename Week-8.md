@@ -7,4 +7,6 @@ Chris- Setup skeleton for project and think about project workflow.
 
 Troy- Troy I study spring notes
 
+Erik Thomas: This weekend I reviewed over spring and annotations.
+
 
