@@ -57,10 +57,11 @@ Leonardo - Yesterday I studied over some concepts I couldn't answer on QC and I 
 
 Troy - Yesterday I was debugging and writing java-script for my project.
 
-Chris - Checked the difference between Ajax and Fetch as well as learned more about data structures and event handlers in JavaScript.
+Chris - Checked the difference between Ajax and Fetch as well as learn more about data structures and event handlers in JavaScript.
 
 Courtney - yesterday I studied for the qc, learned about hibernate, and helped some people debug their project.
 
 Dannieee- Yesterday I studied for qc and then looked at forwarding vs redirects after. Roadblocks I couldn't find my dbeaver schema folder and then when I went to research why stack overflow was down.
 
+Erik Thomas - Yesterday I finished prep for my second presentation and decided to "freeze" it to avoid making last-minute changes and mistakes.
 
