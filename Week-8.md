@@ -9,4 +9,22 @@ Troy- Troy I study spring notes
 
 Erik Thomas: This weekend I reviewed over spring and annotations.
 
+# Tuesday
+courtney: I spent yesterday working on project 2, my portfolio, and studying for QC. I'm still not confident in my skills with spring mvc, data, and boot. I think I'll continue looking over the material, and hopefully project 2 will help me solidify some things. In project 2, i'm creating a model for the insurance claims. I need to look back at Java's date/time stuff to see if those might help me.
+
+Dannieee- yesterday I worked on the forms and dashboard html and css. I need to look over some annotations for qc.
+
+Troy I worked on the logging aspect on project 2
+
+Chris- Looked up Chart.js for project and started working to learn it.
+
+Leo-Studied over topics for QC
+
+Erik Thomas: Yesterday, I Studied Spring for the upcoming QC
+
+
+
+
+ 
+
 
