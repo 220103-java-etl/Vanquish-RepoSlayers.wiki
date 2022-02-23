@@ -22,6 +22,18 @@ Leo-Studied over topics for QC
 
 Erik Thomas: Yesterday, I Studied Spring for the upcoming QC
 
+# Wednesday
+Chris- Looked over the data to determine starting point for cleaning if necessary
+
+Dannieee- yesterday I looked at excel spring sheet and worked on the css for the dashboard for the project for a minute
+
+Leo - Yesterday I worked on the project, I was able to implement some methods into the log-in and user registration
+
+Courtney: i studied spring and did okay on my QC, so i took a break. Worked on my portfolio some. 
+
+Erik Thomas: Looked over the dirty data for the project.
+
+Troy I worked on my portfolio and looked over the dirty data.
 
 
 
