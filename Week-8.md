@@ -35,6 +35,19 @@ Erik Thomas: Looked over the dirty data for the project.
 
 Troy I worked on my portfolio and looked over the dirty data.
 
+# Thursday
+Courtney: yesterday i spent 6 hours trying to install talend. I never got it installed and now every time i open a new project i have to reconfigure it. Did not get anything done with the project, but i at least know where i'm heading. 
+
+Erik Thomas: Yesterday I worked on the backend of the project to create a claim controller and insurance model.
+
+Troy yesterday I worked debugging my dbeaver and I look over talend.
+
+Chris - Worked on project and data provided to us from other team.
+
+Dannieee- yesterday I started working on a different dashboard that might fit the aesthetics the better and I would like to finish that today
+
+
+
 
 
  
