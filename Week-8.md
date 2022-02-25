@@ -55,6 +55,11 @@ Chris - Reviewed Talend and worked on project2
 
 danniesss- yesterday I watched a couple videos of etl and finished the rest of the second dashboard in case we wanted something a bit more aesthetically pleasing
 
+Erik Thomas: Yesterday I reviewed working with Talend and created a controller for claim in project 2.
+
+Leo - Yesterday I worked on the project with my group
+
+
 
 
 
