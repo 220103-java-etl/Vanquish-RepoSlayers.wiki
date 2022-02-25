@@ -46,6 +46,19 @@ Chris - Worked on project and data provided to us from other team.
 
 Dannieee- yesterday I started working on a different dashboard that might fit the aesthetics the better and I would like to finish that today
 
+# Friday
+Courtney: I worked on the claim services
+
+Troy I review on talend view and work on extracting project 2 data through talend.
+
+Chris - Reviewed Talend and worked on project2
+
+danniesss- yesterday I watched a couple videos of etl and finished the rest of the second dashboard in case we wanted something a bit more aesthetically pleasing
+
+
+
+
+
 
 
 
