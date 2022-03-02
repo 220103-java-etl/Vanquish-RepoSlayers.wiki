@@ -21,4 +21,17 @@ troy- Yesterday I studied ETL and little on ETL testing and was trying debugging
 
 courtney-Yesterday, I spent a very long time trying to figure out a very stupid issue. I also studied for QC and wrote the readme. Still not sure what should be in a readme. Would like to get tests set up asap.
 
+## Wed
 
+dannieee- yesterday I went over the BI and ETL concepts. I need to review SQL.
+
+Troy- I went over my portfolio and review over selenium for the project.
+
+leo- Yesterday I worked in my portfolio
+
+Erik Thomas: Yesterday I went over my project to make sure my database matched the code for claim and users and tested on postman.
+
+Leo-yesterday, I tried to use talend but I need some help. I also worked on the readme, but im not sure what to put in there. particularly, what dependencies you need bc everything that I know we need is in the pom.
+
+
+Chris- Worked on merging branches of project 2 and test for compatibility issues.
