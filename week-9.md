@@ -35,3 +35,19 @@ Leo-yesterday, I tried to use talend but I need some help. I also worked on the 
 
 
 Chris- Worked on merging branches of project 2 and test for compatibility issues.
+
+
+# thurs
+leo -Worked on the powerpoint for the project and on my portfolio
+
+Chris - Worked on project(added a couple more features and tested more)
+
+Erik Thomas: Yesterday, alongside my group, we worked on the slideshow and some minor details of our presentation
+
+
+dannieee- yesterday i reviewed the the bi-etl and sql. I forgot how much information there was about SQL and RDs 
+
+Courtney- yesterday I studied for the one on one, wrote the read me, learned some talend basics, and worked on the ppt
+
+Troy - worked on the bdd for the project, review etl and sql notes.
+
